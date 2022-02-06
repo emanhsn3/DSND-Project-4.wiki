@@ -54,7 +54,7 @@ Here is the explanation of each variable in the data:
 The data was clean and doesn't have missing values, I have dropped the RowNumber column because the CustomerId column did the same job also I have dropped the Surname column because it will not help me with my analysis.
 
 
-![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic2.png)
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic_2.png)
 
 
 From the description above you can find that the mean of age is 39 and the max is 92 and the min is 18.
@@ -68,7 +68,7 @@ The customers who closed their accounts were 2037 and who are continues to be cu
 ### - Most customers were from which country?
 
 
-![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic3.png)
+## ![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic3.png)
 
 
 Most customers were from France, and the customers who closed their accounts most of them were from France and Germany.
@@ -87,19 +87,19 @@ The male customers are more than female by 18%, and the customers who closed the
 
 ### - How many numbers of products with customers?
 
-https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic6.png
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic6.png)
 
 Most of the customers have one or two products, and the customers who closed their accounts most of them had one product, also the customers with four products all of them closed their account.
 
 ### - what are the ages of the bank customers?
 
-https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic7.png
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic7.png)
 
 Most of the customers were from 30 to 40 years old
 
 ### - What is the balance of customers who closed their accounts?
 
-https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic8.png
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic8.png)
 
 Most customers who closed their accounts were their balance between 100000 dollar to 150000 dollar.
 
@@ -107,7 +107,7 @@ Most customers who closed their accounts were their balance between 100000 dolla
 ### Data preprocessing
 for preprocessing, I have to Re-encode categorical features so for gender column I converted female and male to 0 and 1, also I have used one-hot encoding function to convert the Geography column as shown below.
 
-https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic9.png
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic9.png)
 
 ### Implementation\Evaluation 
 For building the models I have used two classification techniques naive Bayes and random forest, also I decided to dropped the CustomerId column before build the models because I think it will not help with prediction.
