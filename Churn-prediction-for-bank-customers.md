@@ -138,4 +138,4 @@ To make the accuracy higher I tried to improve the model by using GridSearchCV a
 
 It hasn't improved much and maybe that because the random forest is slow learning, also having more data is always good to improve the model results.
 
-to see more detailed of the analysis with data and code check the Github repository [here](https://github.com/emanhsn3/DSND-Project-4)**.
+to see more detailed of the analysis with data and code check the Github repository **[here](https://github.com/emanhsn3/DSND-Project-4)**.
