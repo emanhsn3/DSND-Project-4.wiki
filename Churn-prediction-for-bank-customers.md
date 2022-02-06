@@ -68,7 +68,7 @@ The customers who closed their accounts were 2037 and who are continues to be cu
 ### - Most customers were from which country?
 
 
-## ![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic3.png)
+![](https://github.com/emanhsn3/DSND-Project-4/blob/main/wiki_images/pic3.png)
 
 
 Most customers were from France, and the customers who closed their accounts most of them were from France and Germany.
